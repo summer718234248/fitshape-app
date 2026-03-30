@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>FitShape · 男生减脂瘦脸方案</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Barlow',sans-serif;background:#EFF6FF;color:#1E293B;-webkit-font-smoothing:antialiased}
+.fh{font-family:'Barlow Condensed',sans-serif}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#F1F5F9}::-webkit-scrollbar-thumb{background:#94A3B8;border-radius:3px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes grad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.anim{opacity:0;transform:translateY(30px);transition:all .6s ease}
+.anim.show{opacity:1;transform:translateY(0)}
+.grad-text{background:linear-gradient(135deg,#2563EB,#F97316,#2563EB);background-size:200% 200%;animation:grad 3s ease infinite;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.glass{background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.6)}
+.nav-link{transition:all .2s}.nav-link:hover{color:#2563EB;background:#EFF6FF}
+.tab-btn{transition:all .2s;cursor:pointer}.tab-btn.active{background:#2563EB;color:#fff;box-shadow:0 4px 14px rgba(37,99,235,.3)}
+.card{background:#fff;border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,.06);transition:all .3s}
+.card:hover{box-shadow:0 10px 30px rgba(0,0,0,.08);transform:translateY(-2px)}
+.phase-dot{width:14px;height:14px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px}
+</style>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{heading:['Barlow Condensed','sans-serif'],body:['Barlow','sans-serif']},colors:{primary:'#2563EB','primary-light':'#3B82F6','primary-dark':'#1E40AF',accent:'#F97316'}}}}
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background:transparent">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+<a href="#" class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-orange-500 flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div>
+<span class="fh text-xl font-bold text-blue-900 tracking-tight">FitShape</span>
+</a>
+<div class="hidden lg:flex items-center gap-1">
+<a href="#assessment" class="nav-link px-3 py-2 text-sm font-medium text-slate-500 rounded-lg cursor-pointer">身体评估</a>
+<a href="#diet" class="nav-link px-3 py-2 text-sm font-medium text-slate-500 rounded-lg cursor-pointer">饮食方案</a>
+<a href="#exercise" class="nav-link px-3 py-2 text-sm font-medium text-slate-500 rounded-lg cursor-pointer">运动计划</a>
+<a href="#face" class="nav-link px-3 py-2 text-sm font-medium text-slate-500 rounded-lg cursor-pointer">面部训练</a>
+<a href="#schedule" class="nav-link px-3 py-2 text-sm font-medium text-slate-500 rounded-lg cursor-pointer">周计划</a>
+<a href="#timeline" class="nav-link px-3 py-2 text-sm font-medium text-slate-500 rounded-lg cursor-pointer">阶段目标</a>
+<a href="#pitfalls" class="nav-link px-3 py-2 text-sm font-medium text-slate-500 rounded-lg cursor-pointer">避坑指南</a>
+</div>
+<button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-gray-100 cursor-pointer" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+</div>
+<div id="mobileMenu" class="hidden lg:hidden bg-white/95 backdrop-blur-lg border-t">
+<div class="px-4 py-2 space-y-1">
+<a href="#assessment" onclick="this.parentElement.parentElement.classList.add('hidden')" class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-blue-600 rounded-lg cursor-pointer">身体评估</a>
+<a href="#diet" onclick="this.parentElement.parentElement.classList.add('hidden')" class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-blue-600 rounded-lg cursor-pointer">饮食方案</a>
+<a href="#exercise" onclick="this.parentElement.parentElement.classList.add('hidden')" class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-blue-600 rounded-lg cursor-pointer">运动计划</a>
+<a href="#face" onclick="this.parentElement.parentElement.classList.add('hidden')" class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-blue-600 rounded-lg cursor-pointer">面部训练</a>
+<a href="#schedule" onclick="this.parentElement.parentElement.classList.add('hidden')" class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-blue-600 rounded-lg cursor-pointer">周计划</a>
+<a href="#timeline" onclick="this.parentElement.parentElement.classList.add('hidden')" class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-blue-600 rounded-lg cursor-pointer">阶段目标</a>
+<a href="#pitfalls" onclick="this.parentElement.parentElement.classList.add('hidden')" class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-blue-600 rounded-lg cursor-pointer">避坑指南</a>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+<div class="absolute inset-0 bg-gradient-to-br from-blue-600 via-blue-500 to-orange-400"></div>
+<div class="absolute inset-0 opacity-10"><div class="absolute top-20 left-10 w-72 h-72 bg-white rounded-full blur-3xl"></div><div class="absolute bottom-20 right-10 w-96 h-96 bg-orange-300 rounded-full blur-3xl"></div></div>
+<div class="relative z-10 max-w-4xl mx-auto px-4 text-center text-white" style="animation:fadeUp .8s ease-out">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 backdrop-blur text-sm font-medium mb-8">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+男生专属 · 科学减脂 · 精准瘦脸
+</div>
+<h1 class="fh text-5xl sm:text-7xl md:text-8xl font-bold leading-tight mb-6">塑形计划<br/><span class="text-orange-200">FitShape</span></h1>
+<p class="text-lg text-blue-100 mb-2">身高 181cm · 体重 73kg · BMI 22.3（正常范围）</p>
+<p class="text-base text-blue-200 max-w-2xl mx-auto mb-10">你不胖，只是体脂偏高。科学的降体脂 + 消水肿 + 面部紧致训练，让你 10 周内拥有清晰下颌线。</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a href="#assessment" class="px-8 py-3.5 bg-white text-blue-600 font-semibold rounded-xl hover:bg-blue-50 transition-all shadow-lg cursor-pointer">查看完整方案</a>
+<a href="#diet" class="px-8 py-3.5 bg-white/15 backdrop-blur text-white font-semibold rounded-xl hover:bg-white/25 transition-all border border-white/30 cursor-pointer">饮食方案</a>
+</div>
+<div class="grid grid-cols-3 gap-6 sm:gap-8 mt-16 max-w-md mx-auto">
+<div><div class="text-2xl sm:text-3xl font-bold fh">10周</div><div class="text-sm text-blue-200 mt-1">达到目标</div></div>
+<div><div class="text-2xl sm:text-3xl font-bold fh">3-5kg</div><div class="text-sm text-blue-200 mt-1">目标减重</div></div>
+<div><div class="text-2xl sm:text-3xl font-bold fh">14-15%</div><div class="text-sm text-blue-200 mt-1">目标体脂</div></div>
+</div>
+</div>
+</section>
+
+<!-- ASSESSMENT -->
+<section id="assessment" class="py-16 md:py-20">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="anim mb-10">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div>
+<h2 class="fh text-3xl sm:text-4xl font-bold">身体评估</h2>
+</div>
+<p class="text-slate-500 text-lg ml-[52px]">你的数据正常，只是体脂偏高</p>
+</div>
+
+<div class="anim grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mb-8">
+<div class="card p-4 text-center"><div class="text-3xl font-bold text-blue-600 fh">181<span class="text-sm text-slate-400 ml-1">cm</span></div><div class="text-sm text-slate-500 mt-1">身高</div></div>
+<div class="card p-4 text-center"><div class="text-3xl font-bold text-blue-600 fh">73<span class="text-sm text-slate-400 ml-1">kg</span></div><div class="text-sm text-slate-500 mt-1">体重</div></div>
+<div class="card p-4 text-center"><div class="text-3xl font-bold text-emerald-600 fh">22.3</div><div class="text-sm text-slate-500 mt-1">BMI ✅</div></div>
+<div class="card p-4 text-center"><div class="text-3xl font-bold text-amber-600 fh">18-22<span class="text-sm text-slate-400 ml-1">%</span></div><div class="text-sm text-slate-500 mt-1">体脂率(估)</div></div>
+<div class="card p-4 text-center"><div class="text-3xl font-bold text-orange-600 fh">68-70<span class="text-sm text-slate-400 ml-1">kg</span></div><div class="text-sm text-slate-500 mt-1">目标体重</div></div>
+<div class="card p-4 text-center"><div class="text-3xl font-bold text-emerald-600 fh">14-15<span class="text-sm text-slate-400 ml-1">%</span></div><div class="text-sm text-slate-500 mt-1">目标体脂</div></div>
+</div>
+
+<div class="anim card p-6 sm:p-8 mb-6">
+<h3 class="fh text-xl font-bold mb-6">BMI 评估尺</h3>
+<div class="relative">
+<div class="h-4 rounded-full bg-gradient-to-r from-blue-400 via-green-400 via-yellow-400 to-red-400"></div>
+<div class="absolute top-1/2 -translate-y-1/2 w-1 h-8 bg-slate-900 rounded-full shadow-lg" style="left:37%"></div>
+<div class="absolute -top-8 bg-slate-900 text-white text-xs px-2 py-1 rounded-lg font-semibold" style="left:calc(37% - 24px)">你: 22.3</div>
+</div>
+<div class="flex justify-between mt-3 text-xs text-slate-400">
+<span>偏瘦 &lt;18.5</span><span class="text-emerald-600 font-semibold">正常 18.5-24</span><span>偏胖 24-28</span><span>肥胖 &gt;28</span>
+</div>
+</div>
+
+<div class="anim bg-blue-50 border border-blue-200 rounded-2xl p-6 flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center shrink-0"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+<div><h4 class="font-semibold text-lg mb-1">核心判断</h4><p class="text-slate-600 leading-relaxed">你不胖，BMI 完全正常。脸看起来大是因为<strong class="text-blue-600">体脂偏高 + 可能存在水肿</strong>。重点是降体脂到 15% 以下，面部轮廓会自然清晰。</p></div>
+</div>
+
+<div class="anim grid sm:grid-cols-3 gap-4 mt-6">
+<div class="card p-5"><div class="flex items-center justify-between mb-3"><h4 class="font-semibold">降体脂</h4><span class="text-2xl font-bold fh text-blue-600">60%</span></div><div class="w-full bg-gray-200 rounded-full h-2.5 mb-3"><div class="bg-blue-600 h-2.5 rounded-full" style="width:60%"></div></div><p class="text-sm text-slate-500">全身有氧运动，脸部脂肪最后消失</p></div>
+<div class="card p-5"><div class="flex items-center justify-between mb-3"><h4 class="font-semibold">消水肿</h4><span class="text-2xl font-bold fh text-orange-600">25%</span></div><div class="w-full bg-gray-200 rounded-full h-2.5 mb-3"><div class="bg-orange-500 h-2.5 rounded-full" style="width:25%"></div></div><p class="text-sm text-slate-500">低钠饮食 + 黑咖啡，1-2 周见效</p></div>
+<div class="card p-5"><div class="flex items-center justify-between mb-3"><h4 class="font-semibold">紧致面部</h4><span class="text-2xl font-bold fh text-emerald-600">15%</span></div><div class="w-full bg-gray-200 rounded-full h-2.5 mb-3"><div class="bg-emerald-500 h-2.5 rounded-full" style="width:15%"></div></div><p class="text-sm text-slate-500">面部按摩操，改善下颌线</p></div>
+</div>
+</div>
+</section>
+
+<!-- DIET -->
+<section id="diet" class="py-16 md:py-20 bg-white">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="anim mb-10">
+<div class="flex items-center gap-3 mb-2"><div class="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div><h2 class="fh text-3xl sm:text-4xl font-bold">饮食方案</h2></div>
+<p class="text-slate-500 text-lg ml-[52px]">占瘦脸效果 70%，低钠 + 高钾 + 高蛋白是核心</p>
+</div>
+
+<div class="anim flex gap-2 mb-8 overflow-x-auto pb-2">
+<button onclick="switchTab('rules')" id="tab-rules" class="tab-btn active flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>饮食原则
+</button>
+<button onclick="switchTab('meals')" id="tab-meals" class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap bg-gray-100 text-slate-500 hover:bg-gray-200">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>每日食谱
+</button>
+<button onclick="switchTab('avoid')" id="tab-avoid" class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap bg-gray-100 text-slate-500 hover:bg-gray-200">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>必砍食物
+</button>
+</div>
+
+<div id="panel-rules" class="space-y-3">
+<div class="card p-4 flex items-center gap-4"><div class="w-12 h-12 rounded-xl text-blue-500 bg-blue-50 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></div><div><h4 class="font-semibold">每天饮水 2-2.5L</h4><p class="text-sm text-slate-500">帮助代谢，消水肿</p></div></div>
+<div class="card p-4 flex items-center gap-4"><div class="w-12 h-12 rounded-xl text-red-500 bg-red-50 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div><div><h4 class="font-semibold">每天盐摄入 &lt; 5g</h4><p class="text-sm text-slate-500">钠是面部水肿的头号杀手</p></div></div>
+<div class="card p-4 flex items-center gap-4"><div class="w-12 h-12 rounded-xl text-orange-500 bg-orange-50 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div><h4 class="font-semibold">每天 1 杯黑咖啡</h4><p class="text-sm text-slate-500">早晨喝，利尿消浮肿</p></div></div>
+<div class="card p-4 flex items-center gap-4"><div class="w-12 h-12 rounded-xl text-purple-500 bg-purple-50 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></div><div><h4 class="font-semibold">睡前 3 小时不进食</h4><p class="text-sm text-slate-500">减少夜间脂肪堆积</p></div></div>
+<div class="card p-4 flex items-center gap-4"><div class="w-12 h-12 rounded-xl text-pink-500 bg-pink-50 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><div><h4 class="font-semibold">每周 1 天欺骗餐</h4><p class="text-sm text-slate-500">保持心理平衡，长期坚持</p></div></div>
+</div>
+
+<div id="panel-meals" class="hidden grid sm:grid-cols-2 gap-4">
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-amber-400 to-orange-400 px-5 py-4 flex justify-between items-center"><h4 class="font-bold text-white">早餐（7:30）</h4><span class="text-white/80 text-sm bg-white/20 px-3 py-1 rounded-full">起床后30分钟</span></div><div class="p-5 space-y-2"><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>水煮蛋 × 2</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>全麦面包 1 片 / 红薯 1 个</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>无糖豆浆 / 黑咖啡</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>香蕉 1 根（高钾消水肿）</div></div></div>
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-green-400 to-emerald-400 px-5 py-4 flex justify-between items-center"><h4 class="font-bold text-white">午餐（12:00）</h4><span class="text-white/80 text-sm bg-white/20 px-3 py-1 rounded-full">米饭减半</span></div><div class="p-5 space-y-2"><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>米饭（拳头大小）</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>鸡胸肉/鱼肉/牛肉 150g</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>蔬菜随便吃（西兰花、菠菜）</div><div class="flex items-center gap-3 text-sm text-orange-600"><div class="w-5 h-5 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>菜过水去油，不喝汤</div></div></div>
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-blue-400 to-cyan-400 px-5 py-4 flex justify-between items-center"><h4 class="font-bold text-white">加餐（15:00）</h4><span class="text-white/80 text-sm bg-white/20 px-3 py-1 rounded-full">下午茶</span></div><div class="p-5 space-y-2"><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>黄瓜 1 根 / 小番茄 10 个</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>黑咖啡 1 杯（利尿消水肿）</div></div></div>
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-purple-400 to-violet-400 px-5 py-4 flex justify-between items-center"><h4 class="font-bold text-white">晚餐（18:30）</h4><span class="text-white/80 text-sm bg-white/20 px-3 py-1 rounded-full">20:00前吃完</span></div><div class="p-5 space-y-2"><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>红薯 1 个 / 糙米半碗</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>水煮虾 10 只 / 鸡蛋 2 个</div><div class="flex items-center gap-3 text-sm text-slate-600"><div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>清炒蔬菜 1 盘</div></div></div>
+</div>
+
+<div id="panel-avoid" class="hidden grid sm:grid-cols-2 gap-4">
+<div class="bg-red-50/50 border border-red-200 rounded-2xl p-5 hover:shadow-md transition-all"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-lg bg-red-100 text-red-500 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></div><h4 class="font-semibold text-red-600">外卖/快餐</h4></div><p class="text-sm text-slate-500 mb-1">高钠高油，严重水肿</p><span class="text-sm">替代 → <span class="font-medium text-emerald-600">自制简餐</span></span></div>
+<div class="bg-red-50/50 border border-red-200 rounded-2xl p-5 hover:shadow-md transition-all"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-lg bg-red-100 text-red-500 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></div><h4 class="font-semibold text-red-600">方便面/泡面</h4></div><p class="text-sm text-slate-500 mb-1">钠含量爆炸</p><span class="text-sm">替代 → <span class="font-medium text-emerald-600">荞麦面</span></span></div>
+<div class="bg-red-50/50 border border-red-200 rounded-2xl p-5 hover:shadow-md transition-all"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-lg bg-red-100 text-red-500 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></div><h4 class="font-semibold text-red-600">奶茶/含糖饮料</h4></div><p class="text-sm text-slate-500 mb-1">糖分转化为脂肪</p><span class="text-sm">替代 → <span class="font-medium text-emerald-600">黑咖啡/无糖茶</span></span></div>
+<div class="bg-red-50/50 border border-red-200 rounded-2xl p-5 hover:shadow-md transition-all"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-lg bg-red-100 text-red-500 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></div><h4 class="font-semibold text-red-600">腌制食品</h4></div><p class="text-sm text-slate-500 mb-1">高钠导致水肿</p><span class="text-sm">替代 → <span class="font-medium text-emerald-600">新鲜食材</span></span></div>
+<div class="bg-red-50/50 border border-red-200 rounded-2xl p-5 hover:shadow-md transition-all"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-lg bg-red-100 text-red-500 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></div><h4 class="font-semibold text-red-600">夜宵烧烤炸鸡</h4></div><p class="text-sm text-slate-500 mb-1">脂肪堆积</p><span class="text-sm">替代 → <span class="font-medium text-emerald-600">水煮蛋/鸡胸肉</span></span></div>
+<div class="bg-red-50/50 border border-red-200 rounded-2xl p-5 hover:shadow-md transition-all"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-lg bg-red-100 text-red-500 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></div><h4 class="font-semibold text-red-600">啤酒</h4></div><p class="text-sm text-slate-500 mb-1">酒精导致面部浮肿</p><span class="text-sm">替代 → <span class="font-medium text-emerald-600">无糖气泡水</span></span></div>
+</div>
+</div>
+</section>
+
+<!-- EXERCISE -->
+<section id="exercise" class="py-16 md:py-20">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="anim mb-10">
+<div class="flex items-center gap-3 mb-2"><div class="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11M21 21l-1-1M3 3l1 1M18 22l4-4M2 6l4-4M3 10l7-7M14 21l7-7"/></svg></div><h2 class="fh text-3xl sm:text-4xl font-bold">运动方案</h2></div>
+<p class="text-slate-500 text-lg ml-[52px]">适配 96 班排班，工作日短训 + 休班日强训</p>
+</div>
+<div class="anim grid md:grid-cols-2 gap-6 mb-8">
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-blue-500 to-blue-600 px-6 py-5 flex items-center gap-3 text-white"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><div><h3 class="fh text-xl font-bold">工作日</h3><p class="text-white/80 text-sm">下班后 30-40 分钟</p></div></div><div class="p-5 space-y-2"><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center text-sm font-bold shrink-0">1</div><span class="font-medium text-sm flex-1">热身</span><span class="text-xs text-slate-400">开合跳/高抬腿 5分钟</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center text-sm font-bold shrink-0">2</div><span class="font-medium text-sm flex-1">跳绳</span><span class="text-xs text-slate-400">跳1分休30秒×15分钟</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center text-sm font-bold shrink-0">3</div><span class="font-medium text-sm flex-1">慢跑</span><span class="text-xs text-slate-400">小区/公园 15分钟</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center text-sm font-bold shrink-0">4</div><span class="font-medium text-sm flex-1">拉伸</span><span class="text-xs text-slate-400">全身拉伸 5分钟</span></div></div></div>
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-orange-500 to-red-500 px-6 py-5 flex items-center gap-3 text-white"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><div><h3 class="fh text-xl font-bold">休班日</h3><p class="text-white/80 text-sm">完整训练 60 分钟</p></div></div><div class="p-5 space-y-2"><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-sm font-bold shrink-0">1</div><span class="font-medium text-sm flex-1">俯卧撑</span><span class="text-xs text-slate-400">4组×15个</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-sm font-bold shrink-0">2</div><span class="font-medium text-sm flex-1">引体向上</span><span class="text-xs text-slate-400">4组×8个</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-sm font-bold shrink-0">3</div><span class="font-medium text-sm flex-1">哑铃肩推</span><span class="text-xs text-slate-400">4组×12个</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-sm font-bold shrink-0">4</div><span class="font-medium text-sm flex-1">平板支撑</span><span class="text-xs text-slate-400">4组×45秒</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-sm font-bold shrink-0">5</div><span class="font-medium text-sm flex-1">深蹲</span><span class="text-xs text-slate-400">4组×20个</span></div><div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><div class="w-7 h-7 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-sm font-bold shrink-0">6</div><span class="font-medium text-sm flex-1">跑步收尾</span><span class="text-xs text-slate-400">慢跑15分钟</span></div></div></div>
+</div>
+<div class="anim grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="card p-4 text-center"><div class="w-10 h-10 bg-blue-500 rounded-xl mx-auto mb-3 flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div><div class="text-2xl font-bold fh">500-600</div><div class="text-xs text-slate-400">kcal/h</div><div class="text-sm font-medium mt-1">跑步</div></div>
+<div class="card p-4 text-center"><div class="w-10 h-10 bg-orange-500 rounded-xl mx-auto mb-3 flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div><div class="text-2xl font-bold fh">700-900</div><div class="text-xs text-slate-400">kcal/h</div><div class="text-sm font-medium mt-1">跳绳</div></div>
+<div class="card p-4 text-center"><div class="w-10 h-10 bg-cyan-500 rounded-xl mx-auto mb-3 flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div><div class="text-2xl font-bold fh">500-700</div><div class="text-xs text-slate-400">kcal/h</div><div class="text-sm font-medium mt-1">游泳</div></div>
+<div class="card p-4 text-center"><div class="w-10 h-10 bg-emerald-500 rounded-xl mx-auto mb-3 flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div><div class="text-2xl font-bold fh">400-500</div><div class="text-xs text-slate-400">kcal/h</div><div class="text-sm font-medium mt-1">骑行</div></div>
+</div>
+<div class="anim mt-6 bg-orange-50 border border-orange-200 rounded-2xl p-6">
+<h3 class="font-semibold text-lg mb-4 flex items-center gap-2"><svg class="w-5 h-5 text-orange-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>最低装备：¥145-185（无需健身卡）</h3>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3"><div class="bg-white rounded-xl p-3 text-center"><div class="font-medium text-sm">跳绳</div><div class="text-orange-600 font-bold">¥15</div></div><div class="bg-white rounded-xl p-3 text-center"><div class="font-medium text-sm">瑜伽垫</div><div class="text-orange-600 font-bold">¥30</div></div><div class="bg-white rounded-xl p-3 text-center"><div class="font-medium text-sm">哑铃(可调)</div><div class="text-orange-600 font-bold">¥80-120</div></div><div class="bg-white rounded-xl p-3 text-center"><div class="font-medium text-sm">水杯(1L)</div><div class="text-orange-600 font-bold">¥20</div></div></div>
+</div>
+</div>
+</section>
+
+<!-- FACE EXERCISE -->
+<section id="face" class="py-16 md:py-20 bg-white">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="anim mb-10">
+<div class="flex items-center gap-3 mb-2"><div class="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg></div><h2 class="fh text-3xl sm:text-4xl font-bold">面部专项训练</h2></div>
+<p class="text-slate-500 text-lg ml-[52px]">每天早晚各 5-10 分钟，瘦脸的核心！</p>
+</div>
+<div class="anim bg-blue-50 border border-blue-200 rounded-2xl p-5 mb-8 flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+<div><h4 class="font-semibold">最佳时机：每天早起和睡前各做一次</h4><p class="text-sm text-slate-500 mt-1">整套仅需 10 分钟，坚持 2-4 周即可看到下颌线变化</p></div>
+</div>
+<div class="anim grid sm:grid-cols-2 gap-6">
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-blue-500 to-indigo-500 px-5 py-4 flex justify-between items-center text-white"><h3 class="fh text-lg font-bold">下颌线紧致</h3><div class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full text-sm"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>3分钟</div></div><div class="p-5 space-y-3"><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</div><p class="text-sm text-slate-600 leading-relaxed">头后仰45°，嘴巴张大→闭合，感受下巴拉伸 ×20次×3组</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</div><p class="text-sm text-slate-600 leading-relaxed">手背从下巴向耳后推刮（促进淋巴排毒）×20次×2组</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</div><p class="text-sm text-slate-600 leading-relaxed">舌头顶上颚，保持10秒 ×10次</p></div></div></div>
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-orange-500 to-red-500 px-5 py-4 flex justify-between items-center text-white"><h3 class="fh text-lg font-bold">咬肌放松</h3><div class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full text-sm"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2分钟</div></div><div class="p-5 space-y-3"><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</div><p class="text-sm text-slate-600 leading-relaxed">指关节在咬肌处画圈按摩（耳垂下方）每侧30秒×3组</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</div><p class="text-sm text-slate-600 leading-relaxed">大张嘴→用力闭合，感受咬肌发力再放松 ×15次</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-orange-100 text-orange-500 flex items-center justify-center text-xs shrink-0 mt-0.5">!</div><p class="text-sm text-orange-600 leading-relaxed font-medium">有磨牙/咬牙习惯一定要改！咬肌肥大是方脸主因</p></div></div></div>
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-teal-500 to-cyan-500 px-5 py-4 flex justify-between items-center text-white"><h3 class="fh text-lg font-bold">消水肿按摩</h3><div class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full text-sm"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>3分钟</div></div><div class="p-5 space-y-3"><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</div><p class="text-sm text-slate-600 leading-relaxed">双手搓热，按压眼眶周围促进循环 ×10秒</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</div><p class="text-sm text-slate-600 leading-relaxed">从鼻翼向太阳穴提拉（消除法令纹+浮肿）×20次</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</div><p class="text-sm text-slate-600 leading-relaxed">从下巴沿下颌线推到耳后（紧致下颌线）×20次</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">4</div><p class="text-sm text-slate-600 leading-relaxed">按压耳后淋巴结（面部排水）每侧10秒</p></div></div></div>
+<div class="card overflow-hidden"><div class="bg-gradient-to-r from-purple-500 to-violet-500 px-5 py-4 flex justify-between items-center text-white"><h3 class="fh text-lg font-bold">颈部拉伸</h3><div class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full text-sm"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2分钟</div></div><div class="p-5 space-y-3"><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</div><p class="text-sm text-slate-600 leading-relaxed">头向左倾斜，感受右侧拉伸 每侧20秒×3组</p></div><div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-gray-100 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</div><p class="text-sm text-slate-600 leading-relaxed">收下巴：头水平前伸→收回，感受颈部后侧发力 ×15次</p></div></div></div>
+</div>
+</div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" class="py-16 md:py-20">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="anim mb-10">
+<div class="flex items-center gap-3 mb-2"><div class="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></div><h2 class="fh text-3xl sm:text-4xl font-bold">96 班周计划</h2></div>
+<p class="text-slate-500 text-lg ml-[52px]">上2休2 / 上3休1，每天面部操不能落下</p>
+</div>
+<div class="anim grid grid-cols-7 gap-2 mb-8">
+<div class="text-center"><div class="bg-blue-500 rounded-t-xl px-1 py-2 text-white fh font-bold text-sm">周一</div><div class="bg-gray-50 rounded-b-xl p-2 border border-t-0 border-gray-200"><div class="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium mb-1 bg-blue-100 text-blue-700">上班</div><p class="text-[10px] sm:text-xs text-slate-500">快走 30分钟</p></div></div>
+<div class="text-center"><div class="bg-blue-500 rounded-t-xl px-1 py-2 text-white fh font-bold text-sm">周二</div><div class="bg-gray-50 rounded-b-xl p-2 border border-t-0 border-gray-200"><div class="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium mb-1 bg-blue-100 text-blue-700">上班</div><p class="text-[10px] sm:text-xs text-slate-500">跳绳 30分钟</p></div></div>
+<div class="text-center"><div class="bg-orange-500 rounded-t-xl px-1 py-2 text-white fh font-bold text-sm">周三</div><div class="bg-gray-50 rounded-b-xl p-2 border border-t-0 border-gray-200"><div class="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium mb-1 bg-orange-100 text-orange-700">休班</div><p class="text-[10px] sm:text-xs text-slate-500">力量+有氧 60分钟</p></div></div>
+<div class="text-center"><div class="bg-orange-500 rounded-t-xl px-1 py-2 text-white fh font-bold text-sm">周四</div><div class="bg-gray-50 rounded-b-xl p-2 border border-t-0 border-gray-200"><div class="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium mb-1 bg-orange-100 text-orange-700">休班</div><p class="text-[10px] sm:text-xs text-slate-500">户外跑步 60分钟</p></div></div>
+<div class="text-center"><div class="bg-blue-500 rounded-t-xl px-1 py-2 text-white fh font-bold text-sm">周五</div><div class="bg-gray-50 rounded-b-xl p-2 border border-t-0 border-gray-200"><div class="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium mb-1 bg-blue-100 text-blue-700">上班</div><p class="text-[10px] sm:text-xs text-slate-500">跳绳 30分钟</p></div></div>
+<div class="text-center"><div class="bg-blue-500 rounded-t-xl px-1 py-2 text-white fh font-bold text-sm">周六</div><div class="bg-gray-50 rounded-b-xl p-2 border border-t-0 border-gray-200"><div class="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium mb-1 bg-blue-100 text-blue-700">上班</div><p class="text-[10px] sm:text-xs text-slate-500">快走 30分钟</p></div></div>
+<div class="text-center"><div class="bg-emerald-500 rounded-t-xl px-1 py-2 text-white fh font-bold text-sm">周日</div><div class="bg-gray-50 rounded-b-xl p-2 border border-t-0 border-gray-200"><div class="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium mb-1 bg-emerald-100 text-emerald-700">休班</div><p class="text-[10px] sm:text-xs text-slate-500">游泳/骑行 60分钟</p></div></div>
+</div>
+<div class="anim card p-6">
+<h3 class="fh text-xl font-bold mb-5">每日固定习惯（无论上班/休班）</h3>
+<div class="space-y-3">
+<div class="flex items-start gap-4"><div class="w-16 text-sm font-bold text-blue-600 shrink-0 pt-0.5">07:00</div><div class="w-2 h-2 rounded-full bg-blue-600 mt-2 shrink-0"></div><p class="text-sm text-slate-500">温水 + 黑咖啡 + 面部操 5 分钟 + 早餐</p></div>
+<div class="flex items-start gap-4"><div class="w-16 text-sm font-bold text-blue-600 shrink-0 pt-0.5">工作期间</div><div class="w-2 h-2 rounded-full bg-blue-600 mt-2 shrink-0"></div><p class="text-sm text-slate-500">每小时起身 5 分钟 · 饮水 1.5L · 午餐过水去油</p></div>
+<div class="flex items-start gap-4"><div class="w-16 text-sm font-bold text-blue-600 shrink-0 pt-0.5">下班后</div><div class="w-2 h-2 rounded-full bg-blue-600 mt-2 shrink-0"></div><p class="text-sm text-slate-500">有氧 30-40 分钟 + 面部操 5 分钟 · 晚餐清淡</p></div>
+<div class="flex items-start gap-4"><div class="w-16 text-sm font-bold text-blue-600 shrink-0 pt-0.5">22:30</div><div class="w-2 h-2 rounded-full bg-blue-600 mt-2 shrink-0"></div><p class="text-sm text-slate-500">面部按摩 5 分钟 + 拉伸 5 分钟 · 23:00 前入睡</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="py-16 md:py-20 bg-white">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="anim mb-10">
+<div class="flex items-center gap-3 mb-2"><div class="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h2 class="fh text-3xl sm:text-4xl font-bold">阶段目标</h2></div>
+<p class="text-slate-500 text-lg ml-[52px]">逐步逼近理想状态</p>
+</div>
+<div class="anim relative">
+<div class="absolute left-4 sm:left-6 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500 via-orange-500 via-emerald-500 to-purple-500"></div>
+<div class="space-y-6">
+<div class="relative pl-12 sm:pl-16"><div class="absolute left-2 sm:left-4 top-6 w-3.5 h-3.5 rounded-full bg-blue-500 border-4 border-white shadow"></div><div class="card p-5 border-l-4 border-blue-500"><div class="flex flex-wrap items-center gap-3 mb-2"><span class="fh text-lg font-bold">Phase 1</span><span class="font-semibold">消水肿期</span><span class="text-sm bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full">1-2周</span></div><p class="text-sm text-slate-500">体重：不变或 -0.5~1kg</p><p class="text-sm font-medium text-slate-700 mt-1">面部：明显消浮肿，晨起不再"泡面脸"</p></div></div>
+<div class="relative pl-12 sm:pl-16"><div class="absolute left-2 sm:left-4 top-6 w-3.5 h-3.5 rounded-full bg-orange-500 border-4 border-white shadow"></div><div class="card p-5 border-l-4 border-orange-500"><div class="flex flex-wrap items-center gap-3 mb-2"><span class="fh text-lg font-bold">Phase 2</span><span class="font-semibold">降体脂期</span><span class="text-sm bg-orange-50 text-orange-600 px-2 py-0.5 rounded-full">3-6周</span></div><p class="text-sm text-slate-500">体重：降至 70-71kg · 体脂 16-17%</p><p class="text-sm font-medium text-slate-700 mt-1">面部：下颌线开始清晰，双下巴减轻</p></div></div>
+<div class="relative pl-12 sm:pl-16"><div class="absolute left-2 sm:left-4 top-6 w-3.5 h-3.5 rounded-full bg-emerald-500 border-4 border-white shadow"></div><div class="card p-5 border-l-4 border-emerald-500"><div class="flex flex-wrap items-center gap-3 mb-2"><span class="fh text-lg font-bold">Phase 3</span><span class="font-semibold">塑形期</span><span class="text-sm bg-emerald-50 text-emerald-600 px-2 py-0.5 rounded-full">7-10周</span></div><p class="text-sm text-slate-500">体重：降至 68-70kg · 体脂 14-15%</p><p class="text-sm font-medium text-slate-700 mt-1">面部：脸部轮廓分明，下颌线清晰可见</p></div></div>
+<div class="relative pl-12 sm:pl-16"><div class="absolute left-2 sm:left-4 top-6 w-3.5 h-3.5 rounded-full bg-purple-500 border-4 border-white shadow"></div><div class="card p-5 border-l-4 border-purple-500"><div class="flex flex-wrap items-center gap-3 mb-2"><span class="fh text-lg font-bold">Phase 4</span><span class="font-semibold">维持期</span><span class="text-sm bg-purple-50 text-purple-600 px-2 py-0.5 rounded-full">11周+</span></div><p class="text-sm text-slate-500">体重：维持 68-70kg</p><p class="text-sm font-medium text-slate-700 mt-1">面部：持续保持，养成终身习惯</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PITFALLS -->
+<section id="pitfalls" class="py-16 md:py-20">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="anim mb-10">
+<div class="flex items-center gap-3 mb-2"><div class="w-10 h-10 rounded-xl bg-red-500/10 text-red-500 flex items-center justify-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div><h2 class="fh text-3xl sm:text-4xl font-bold">避坑指南</h2></div>
+<p class="text-slate-500 text-lg ml-[52px]">这些错误会让你越减越丑</p>
+</div>
+<div class="anim grid sm:grid-cols-2 gap-4">
+<div class="card p-5 border-l-4 border-red-400"><div class="flex items-center gap-3 mb-2"><span class="text-red-400 text-xl">✕</span><h4 class="font-semibold text-red-600">不吃主食</h4></div><p class="text-sm text-slate-500 mb-2">掉肌肉，代谢降低，脸反而松垮</p><p class="text-sm">正确做法 → <span class="font-medium text-emerald-600">吃优质碳水（糙米、红薯）</span></p></div>
+<div class="card p-5 border-l-4 border-red-400"><div class="flex items-center gap-3 mb-2"><span class="text-red-400 text-xl">✕</span><h4 class="font-semibold text-red-600">只做面部操不运动</h4></div><p class="text-sm text-slate-500 mb-2">面部脂肪不会被"推掉"</p><p class="text-sm">正确做法 → <span class="font-medium text-emerald-600">全身有氧 + 面部操结合</span></p></div>
+<div class="card p-5 border-l-4 border-red-400"><div class="flex items-center gap-3 mb-2"><span class="text-red-400 text-xl">✕</span><h4 class="font-semibold text-red-600">节食/断食</h4></div><p class="text-sm text-slate-500 mb-2">严重反弹，面黄肌瘦</p><p class="text-sm">正确做法 → <span class="font-medium text-emerald-600">每天不低于 1500 kcal</span></p></div>
+<div class="card p-5 border-l-4 border-red-400"><div class="flex items-center gap-3 mb-2"><span class="text-red-400 text-xl">✕</span><h4 class="font-semibold text-red-600">瘦脸霜/瘦脸面膜</h4></div><p class="text-sm text-slate-500 mb-2">没有任何科学依据</p><p class="text-sm">正确做法 → <span class="font-medium text-emerald-600">靠饮食 + 运动 + 按摩</span></p></div>
+<div class="card p-5 border-l-4 border-red-400"><div class="flex items-center gap-3 mb-2"><span class="text-red-400 text-xl">✕</span><h4 class="font-semibold text-red-600">磨牙/单侧咀嚼</h4></div><p class="text-sm text-slate-500 mb-2">咬肌肥大导致脸变方</p><p class="text-sm">正确做法 → <span class="font-medium text-emerald-600">有意识放松咬肌</span></p></div>
+<div class="card p-5 border-l-4 border-red-400"><div class="flex items-center gap-3 mb-2"><span class="text-red-400 text-xl">✕</span><h4 class="font-semibold text-red-600">熬夜</h4></div><p class="text-sm text-slate-500 mb-2">皮质醇升高 → 水肿 + 脂肪囤积</p><p class="text-sm">正确做法 → <span class="font-medium text-emerald-600">23:00 前入睡</span></p></div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 text-white py-12">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
+<div class="flex items-center justify-center gap-2 mb-4">
+<div class="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-orange-500 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div>
+<span class="fh text-lg font-bold">FitShape</span>
+</div>
+<p class="text-slate-400 text-sm mb-2">男生减脂瘦脸方案 · 10周塑形计划</p>
+<p class="text-slate-500 text-xs">科学减脂 | 消除水肿 | 面部紧致 | 适配96班排班</p>
+</div>
+</footer>
+
+<script>
+// Tab switching
+function switchTab(tab) {
+  ['rules','meals','avoid'].forEach(t => {
+    document.getElementById('panel-'+t).classList.toggle('hidden', t !== tab);
+    const btn = document.getElementById('tab-'+t);
+    if(t === tab) { btn.classList.add('active'); btn.classList.remove('bg-gray-100','text-slate-500'); }
+    else { btn.classList.remove('active'); btn.classList.add('bg-gray-100','text-slate-500'); }
+  });
+}
+
+// Navbar scroll
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('nav');
+  if(window.scrollY > 20) { nav.style.background='rgba(255,255,255,.9)'; nav.style.backdropFilter='blur(12px)'; nav.style.boxShadow='0 4px 20px rgba(0,0,0,.08)'; }
+  else { nav.style.background='transparent'; nav.style.backdropFilter='none'; nav.style.boxShadow='none'; }
+});
+
+// Intersection observer for animations
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('show'); });
+}, { threshold: 0.08 });
+document.querySelectorAll('.anim').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
